@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Hot Wheels Title Registry</title>
+</head>
+<body>
+ <h1>Hot Wheels Title Registry</h1>
+ <a href="register.html">Register Title ($5)</a><br>
+ <a href="transfer.html">Transfer Title ($5)</a><br>
+ <a href="print.html">Print Title</a>
+</body>
+</html>
